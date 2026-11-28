@@ -54,6 +54,7 @@ local menu = "wofi"
    hl.exec_cmd("nm-applet --indicator & blueman-applet")
    hl.exec_cmd("waybar & swww-daemon & hypridle")
    hl.exec_cmd("librewolf")
+   hl.exec_cmd(fileManager)
  end)
 
 
