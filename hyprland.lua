@@ -52,7 +52,8 @@ local menu = "wofi"
  hl.on("hyprland.start", function () 
    hl.exec_cmd(terminal)
    hl.exec_cmd("nm-applet --indicator & blueman-applet")
-   hl.exec_cmd("waybar & swww-daemon & librewolf")
+   hl.exec_cmd("waybar & swww-daemon")
+   hl.exec_cmd("librewolf")
  end)
 
 
