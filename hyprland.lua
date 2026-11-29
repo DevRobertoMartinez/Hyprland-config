@@ -38,6 +38,7 @@ hl.monitor({
 local terminal = "kitty"
 local fileManager = "nautilus"
 local menu = "wofi --show drun --allow-images"
+local browser = "librewolf"
 
 
 -------------------
@@ -283,6 +284,7 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(menu))
 
 -- Move focus with mainMod + arrow keys
