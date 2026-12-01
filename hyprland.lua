@@ -75,6 +75,10 @@ hl.on("hyprland.start", function()
 
     hl.exec_cmd("bash ~/.config/hypr/start.sh")
 
+    -- Start apps on workspaces.
+    hl.exec_cmd(terminal, { workspace = "1 silent" })
+    hl.exec_cmd(browser, { workspace = "2 silent" })
+end)
 
 
 -------------------------------
