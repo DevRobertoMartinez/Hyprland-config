@@ -23,12 +23,26 @@ local mocha = require("mocha")
 
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
-    output   = "",
+    output   = "eDP-1",
+    mode     = "preferred",
+    position = "auto",
+    scale    = 1,
+})
+
+hl.monitor({
+    output   = "HDMI-A-1",
     mode     = "preferred",
     position = "auto",
     scale    = "auto",
+    mirror   = "eDP-1",
 })
 
+hl.monitor({
+    output   = "",
+    mode     = "preferred",
+    position = "auto",
+    scale    = 1,
+})
 
 ---------------------
 ---- MY PROGRAMS ----
