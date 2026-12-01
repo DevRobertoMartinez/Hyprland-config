@@ -57,6 +57,10 @@ local browser = "librewolf"
    hl.exec_cmd("librewolf")
    hl.exec_cmd(fileManager)
  end)
+    hl.exec_cmd("awww-daemon")
+
+    hl.exec_cmd("bash ~/.config/hypr/start.sh")
+
 
 
 -------------------------------

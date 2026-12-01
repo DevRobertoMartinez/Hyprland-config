@@ -4,7 +4,7 @@
 #swww-daemon &
 
 # setting wallpaper
-swww img ~/Wallpapers/lofiwallpaper.png &
+awww img ~/Wallpapers/lofiwallpaper.png &
 
 # you can install this by adding 
 # pkgs.networkmanagerapplet to your packages
