@@ -323,6 +323,12 @@ hl.bind(mainMod .. " + SHIFT + TAB",   hl.dsp.focus({ workspace = "e-1" }))
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + mouse_up",   hl.dsp.focus({ workspace = "e-1" }))
 
+-- Focus monitors
+hl.bind(mainMod .. " + ALT + TAB",
+    hl.dsp.focus({ monitor = "+1" }))
+hl.bind(mainMod .. " + ALT + SHIFT + TAB",
+    hl.dsp.focus({ monitor = "-1" }))
+
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
