@@ -36,7 +36,7 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal = "kitty"
-local fileManager = "nautilus"
+local fileManager = "kitty yazi"
 local menu = "wofi --show drun --allow-images"
 local browser = "librewolf"
 
