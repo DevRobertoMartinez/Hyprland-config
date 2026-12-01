@@ -349,6 +349,16 @@ hl.bind(mainMod .. " + ALT + K",
 hl.bind(mainMod .. " + ALT + L",
     hl.dsp.window.swap({ direction = "right" }))
 
+-- Resize the active window
+hl.bind(mainMod .. " + SHIFT + H",
+    hl.dsp.window.resize({ x = -50, y = 0, relative = true }))
+hl.bind(mainMod .. " + SHIFT + J",
+    hl.dsp.window.resize({ x = 0, y = 50, relative = true }))
+hl.bind(mainMod .. " + SHIFT + K",
+    hl.dsp.window.resize({ x = 0, y = -50, relative = true }))
+hl.bind(mainMod .. " + SHIFT + L",
+    hl.dsp.window.resize({ x = 50, y = 0, relative = true }))
+
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
