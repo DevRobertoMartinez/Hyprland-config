@@ -51,6 +51,7 @@ local browser = "librewolf"
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function()
+    hl.exec_cmd("hyprctl setcursor catppuccin-mocha-mauve-cursors 24")
     hl.exec_cmd("waybar")
     hl.exec_cmd("awww-daemon")
     hl.exec_cmd("nm-applet --indicator")
@@ -68,8 +69,11 @@ hl.on("hyprland.start", function()
 
 -- See https://wiki.hypr.land/configuring/core/environment-variables/
 
+hl.env("XCURSOR_THEME", "catppuccin-mocha-mauve-cursors")
 hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_THEME", "catppuccin-mocha-mauve-cursors")
 hl.env("HYPRCURSOR_SIZE", "24")
+
 
 
 -----------------------
